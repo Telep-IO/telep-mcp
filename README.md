@@ -61,4 +61,4 @@ Call a paid tool without payment and it returns the price as an x402 `PaymentReq
 
 It is a single Cloudflare Worker with no dependencies: `npx wrangler deploy`.
 
-Run by [Telep IO LLC](https://telep.io), Medina, Ohio.
+Run by [Telep IO LLC](https://telep.io), Valley City, Ohio.
